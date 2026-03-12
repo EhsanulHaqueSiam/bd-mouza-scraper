@@ -1,0 +1,56 @@
+[
+  {
+    "mouza": "তীরেরহাট",
+    "mouza_id": "144",
+    "land_type": "বাস্তু",
+    "price_bn": ""
+  },
+  {
+    "mouza": "তীরেরহাট",
+    "mouza_id": "144",
+    "land_type": "ডাঙ্গা",
+    "price_bn": "১০,৮৩৮"
+  },
+  {
+    "mouza": "তীরেরহাট",
+    "mouza_id": "144",
+    "land_type": "পুকুর",
+    "price_bn": "১০,৮৩৮"
+  },
+  {
+    "mouza": "কাদিরপাড়া",
+    "mouza_id": "145",
+    "land_type": "বাস্তু",
+    "price_bn": "৭,২৭৩"
+  },
+  {
+    "mouza": "কাদিরপাড়া",
+    "mouza_id": "145",
+    "land_type": "ডাঙ্গা",
+    "price_bn": "৩৫,০৩৫"
+  },
+  {
+    "mouza": "কাদিরপাড়া",
+    "mouza_id": "145",
+    "land_type": "পুকুর",
+    "price_bn": "৩৫,০৩৫"
+  },
+  {
+    "mouza": "শাহবাজপুর",
+    "mouza_id": "146",
+    "land_type": "বাস্তু",
+    "price_bn": "৩৫,০৩৫"
+  },
+  {
+    "mouza": "শাহবাজপুর",
+    "mouza_id": "146",
+    "land_type": "ডাঙ্গা",
+    "price_bn": "৩৫,০৩৫"
+  },
+  {
+    "mouza": "শাহবাজপুর",
+    "mouza_id": "146",
+    "land_type": "পুকুর",
+    "price_bn": "৩৫,০৩৫"
+  }
+]
